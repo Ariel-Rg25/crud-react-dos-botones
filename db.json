@@ -1,0 +1,16 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop HP",
+      "price": 850,
+      "description": "16GB RAM, 512GB SSD"
+    },
+    {
+      "id": 2,
+      "name": "Mouse Logitech",
+      "price": 25,
+      "description": "Inalámbrico"
+    }
+  ]
+}
